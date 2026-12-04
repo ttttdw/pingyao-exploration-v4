@@ -89,3 +89,17 @@ main{max-width:1600px;margin:auto;padding:36px 4.5% 42px;min-height:calc(100vh -
 .clue-figure{width:100%}
 .clue-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:600px){.clue-choices{grid-template-columns:minmax(0,1fr)}}
+
+/* Digital guide and the clothing exhibit use the existing stop layout. */
+.guide-body.embedded-guide { display: block; padding: 0 13px 12px; }
+.guide-frame { width: 100%; height: 610px; display: block; border: 0; }
+.person-exhibit > .button { flex: 0 0 auto; text-align: center; }
+#dialog.attire-exhibit { width: min(1140px, calc(100vw - 32px)); max-width: none; padding: 16px; }
+.attire-frame { display: block; width: 100%; height: min(72dvh, 760px); border: 1px solid var(--line); background: var(--paper); }
+.exhibit-open { display: inline-block; margin-top: 10px; }
+@media (max-width: 560px) {
+  .person-exhibit { flex-wrap: wrap; }
+  .person-exhibit > .button { margin-left: auto; }
+  #dialog.attire-exhibit { width: calc(100vw - 16px); padding: 10px; }
+  .attire-frame { height: 69dvh; }
+}

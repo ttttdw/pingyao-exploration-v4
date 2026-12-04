@@ -1,0 +1,322 @@
+{
+  "stage": {
+    "width": 832,
+    "height": 480,
+    "actor": {
+      "left": 308,
+      "top": 96,
+      "width": 216,
+      "height": 384
+    }
+  },
+  "scenes": [
+    {
+      "id": "01_yingxun_gate",
+      "zh": "迎薰门",
+      "en": "Yingxun Gate",
+      "intro": {
+        "zh": "欢迎来到平遥。昔日商人曾从这座城门往来。让我们从这里走进平遥的商贸往事。",
+        "en": "Welcome to Pingyao, where merchants once passed through these gates. Let's begin our journey into the city's trading past."
+      }
+    },
+    {
+      "id": "02_city_tower",
+      "zh": "市楼",
+      "en": "City Tower",
+      "intro": {
+        "zh": "这里是市楼，它矗立在平遥旧时的商业街上。想象一下，当年街巷里商贩云集的景象。",
+        "en": "This is the City Tower, rising above Pingyao's old shopping streets. Imagine the lively trade that once filled these lanes."
+      }
+    },
+    {
+      "id": "03_rishengchang",
+      "zh": "日昇昌票号",
+      "en": "Rishengchang Draft Bank",
+      "intro": {
+        "zh": "这里是日昇昌。过去，商人可以通过汇兑把资金转到很远的地方。信任把不同地方的生意联系了起来。",
+        "en": "Here at Rishengchang, merchants used remittances to transfer money over long distances. Trust helped connect businesses across China."
+      }
+    },
+    {
+      "id": "04_county_yamen",
+      "zh": "平遥县衙",
+      "en": "Pingyao County Yamen",
+      "intro": {
+        "zh": "这里是平遥县衙，过去是知县处理地方事务的地方。走进院落，可以看到古城历史的另一面。",
+        "en": "This is Pingyao's old county government office, where magistrates handled local affairs. Its courtyards reveal another side of the city's past."
+      }
+    },
+    {
+      "id": "05_tongxinggong",
+      "zh": "同兴公镖局",
+      "en": "Tongxinggong Escort Agency",
+      "intro": {
+        "zh": "这里是同兴公镖局。过去，平遥商人托付镖局护送银两与货物。你可以问我镖旗、镖师的行规，或同兴公的故事。",
+        "en": "Welcome to the Tongxinggong Escort Agency. Merchants entrusted escort agencies with their silver and goods. Ask me about escort flags, rules on the road, or the agency's story."
+      }
+    },
+    {
+      "id": "06_confucian_temple",
+      "zh": "平遥文庙",
+      "en": "Pingyao Confucian Temple",
+      "intro": {
+        "zh": "这里是平遥文庙。请看眼前的殿宇、屋檐和院落，让我们在这里停留片刻。",
+        "en": "This is the Pingyao Confucian Temple. Let's take a moment to look at the hall, its sweeping roof, and the courtyard."
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "bank-1-0",
+      "topic": "bank",
+      "group": 1,
+      "order": 0,
+      "q": {
+        "zh": "票号是不是就相当于古代的银行？",
+        "en": "Was a draft bank basically an ancient version of today's bank?"
+      },
+      "a": {
+        "zh": "可以这么理解。票号主要经营汇兑，帮助商人在不同城市之间转移资金。过去商人需要带着大量银子赶路，非常危险。有了票号，只需要携带一张汇票，就可以在其他城市领取银两。",
+        "en": "In a way, yes. Draft banks mainly provided money transfer services between cities. In the past, merchants had to carry large amounts of silver, which was dangerous. With draft banks, they could carry a bill of exchange instead."
+      }
+    },
+    {
+      "id": "bank-1-1",
+      "topic": "bank",
+      "group": 1,
+      "order": 1,
+      "q": {
+        "zh": "一张纸真的能换到那么多银子吗？",
+        "en": "Could a simple piece of paper really be exchanged for so much silver?"
+      },
+      "a": {
+        "zh": "当然可以，但前提是汇票必须真实有效。商人在一家票号存入银两，再凭汇票到其他地方的分号取钱，这样就不用一路押送现银了。",
+        "en": "Yes, as long as the bill was genuine. A merchant could deposit silver at one branch and withdraw it at another using the bill. This removed the need to transport the silver physically."
+      }
+    },
+    {
+      "id": "bank-1-2",
+      "topic": "bank",
+      "group": 1,
+      "order": 2,
+      "q": {
+        "zh": "那他们怎么防止别人伪造汇票？",
+        "en": "How did they prevent people from forging these bills?"
+      },
+      "a": {
+        "zh": "日昇昌有一套独特的防伪方法，其中最有名的就是“汉字密押”。他们用特定的汉字编码日期和金额，只有掌握密码规则的人才能正确识别，大大提高了交易安全性。",
+        "en": "Rishengchang used a special security system, including secret codes based on Chinese characters. These codes represented dates and amounts. Only trained staff knew how to interpret them, making forgery much harder."
+      }
+    },
+    {
+      "id": "bank-2-0",
+      "topic": "bank",
+      "group": 2,
+      "order": 0,
+      "q": {
+        "zh": "雷履泰是谁？他为什么会想到创办票号？",
+        "en": "Who was Lei Lütai, and how did he come up with the idea of a draft bank?"
+      },
+      "a": {
+        "zh": "雷履泰是日昇昌的首任大掌柜。他原本在颜料庄工作，发现商人经常需要在不同城市之间运送银两，不仅费时，而且危险。于是他提出用汇票代替直接运银的办法。",
+        "en": "Lei Lütai was the first chief manager of Rishengchang. He originally worked in a pigment trading business. After noticing how risky and expensive it was to transport silver between cities, he proposed using bills of exchange instead."
+      }
+    },
+    {
+      "id": "bank-2-1",
+      "topic": "bank",
+      "group": 2,
+      "order": 1,
+      "q": {
+        "zh": "那老板为什么愿意听他的建议？",
+        "en": "Why did the owner agree with his idea?"
+      },
+      "a": {
+        "zh": "因为这个办法既能解决商人的实际需求，也有很大的商业潜力。1823年前后，财东李大全接受了雷履泰的建议，将原来的颜料庄改为经营汇兑业务的票号。",
+        "en": "Because the idea solved a real problem and offered a promising business opportunity. Around 1823, the owner, Li Daquan, accepted Lei's proposal and transformed the original trading business into a draft bank."
+      }
+    },
+    {
+      "id": "bank-2-2",
+      "topic": "bank",
+      "group": 2,
+      "order": 2,
+      "q": {
+        "zh": "那雷履泰为什么能成为大掌柜？",
+        "en": "How did Lei Lütai become the chief manager?"
+      },
+      "a": {
+        "zh": "因为他不仅了解商人的需求，还熟悉经营管理。他的经历说明，晋商很重视实际能力和商业经验。一个优秀的掌柜，甚至可以决定一家商号未来的发展方向。",
+        "en": "Because he understood both merchants' needs and business management. His story shows how much Shanxi merchants valued practical experience and ability. A talented manager could shape the future of an entire business."
+      }
+    },
+    {
+      "id": "bank-3-0",
+      "topic": "bank",
+      "group": 3,
+      "order": 0,
+      "q": {
+        "zh": "听说晋商有一种“身股”制度，员工也能分红吗？",
+        "en": "I've heard that Shanxi merchants had a system called \"Shengu.\" Could employees really share the profits?"
+      },
+      "a": {
+        "zh": "没错。“身股”就是员工凭借自己的劳动、能力和贡献获得分红资格。财东投入的资金叫“银股”，员工获得的分红权益叫“身股”。这让优秀的掌柜和伙计也能分享商号的发展成果。",
+        "en": "That's right. \"Shengu,\" or labor shares, allowed employees to receive a share of business profits based on their work and contributions. Investors held capital shares, while qualified employees could earn profit-sharing rights through their service."
+      }
+    },
+    {
+      "id": "bank-3-1",
+      "topic": "bank",
+      "group": 3,
+      "order": 1,
+      "q": {
+        "zh": "那一个普通学徒也有机会获得身股吗？",
+        "en": "Could an ordinary apprentice earn labor shares too?"
+      },
+      "a": {
+        "zh": "有机会，但通常要经过长期培养和考察。学徒需要从基础工作做起，逐渐积累经验、获得信任，表现优秀的人才可能获得身股资格。",
+        "en": "Yes, but it usually required years of training and evaluation. Apprentices started with basic tasks, gained experience, and built trust. Those who performed well could eventually qualify for labor shares."
+      }
+    },
+    {
+      "id": "bank-3-2",
+      "topic": "bank",
+      "group": 3,
+      "order": 2,
+      "q": {
+        "zh": "这种制度对票号有什么好处？",
+        "en": "How did this system benefit the draft bank?"
+      },
+      "a": {
+        "zh": "它让员工的收入和商号经营成果联系起来。商号经营得好，符合资格的员工也能获得更多分红，因此大家更有动力维护信誉、做好生意。",
+        "en": "It connected employees' rewards to the success of the business. When the firm performed well, eligible employees could receive larger profit shares. This encouraged loyalty, responsibility, and better performance."
+      }
+    },
+    {
+      "id": "escort-1-0",
+      "topic": "escort",
+      "group": 1,
+      "order": 0,
+      "q": {
+        "zh": "听说同兴公镖局的创办人以前是在面馆工作的？",
+        "en": "Is it true that the founder of Tongxinggong once worked in a noodle shop?"
+      },
+      "a": {
+        "zh": "没错。他叫王正清，年轻时在北京的面馆做工。相传，他经常用轧面杖练习武艺，练出了很大的臂力，因此被称为“面王”。后来，他拜师习武，逐渐成为著名的武术高手。",
+        "en": "Yes. His name was Wang Zhengqing. When he was young, he worked in a noodle shop in Beijing. According to local accounts, he practiced martial arts with a noodle-rolling pole and developed remarkable strength, earning the nickname \"Noodle King.\" He later trained under martial arts masters and became a renowned fighter."
+      }
+    },
+    {
+      "id": "escort-1-1",
+      "topic": "escort",
+      "group": 1,
+      "order": 1,
+      "q": {
+        "zh": "那他为什么后来要开镖局？",
+        "en": "Why did he decide to establish an escort agency?"
+      },
+      "a": {
+        "zh": "因为当时商人经常需要长途运输货物和银两，途中可能遇到盗匪。王正清凭借自己的武艺和声望，创办了同兴公镖局，为商人提供护送服务。",
+        "en": "Because merchants often had to transport valuable goods and silver over long distances, facing the risk of robbery. Wang used his martial arts skills and reputation to establish Tongxinggong, offering protection for merchants and their cargo."
+      }
+    },
+    {
+      "id": "escort-1-2",
+      "topic": "escort",
+      "group": 1,
+      "order": 2,
+      "q": {
+        "zh": "镖局是不是武功越高，生意就越好？",
+        "en": "Did better martial arts skills always mean better business?"
+      },
+      "a": {
+        "zh": "武功当然重要，但信誉同样重要。商人把贵重货物交给镖局，需要相信他们能够安全送达。所以一个总镖头的名声、人脉和信用，往往也是镖局的重要资本。",
+        "en": "Martial arts skills were important, but reputation mattered just as much. Merchants needed to trust the agency with valuable goods. A chief escort's reputation, connections, and reliability were essential to the business."
+      }
+    },
+    {
+      "id": "escort-2-0",
+      "topic": "escort",
+      "group": 2,
+      "order": 0,
+      "q": {
+        "zh": "以前镖车上为什么总要插一面旗子？",
+        "en": "Why did escort wagons always carry a flag?"
+      },
+      "a": {
+        "zh": "那叫“镖旗”，相当于镖局的身份标志。不同镖局有自己的旗号，路上的人看到旗子，就知道这批货物由谁护送。镖旗也代表着镖局的信誉和名声。",
+        "en": "That was called an escort flag. It identified the agency protecting the shipment. When people saw the flag, they knew who was responsible for the cargo. It also represented the agency's reputation and credibility."
+      }
+    },
+    {
+      "id": "escort-2-1",
+      "topic": "escort",
+      "group": 2,
+      "order": 1,
+      "q": {
+        "zh": "听说同兴公还帮慈禧太后押送过银子？",
+        "en": "I heard Tongxinggong once transported silver for Empress Dowager Cixi. Is that true?"
+      },
+      "a": {
+        "zh": "据同兴公镖局的历史记载，1900年，慈禧太后和光绪帝西行期间，王正清的儿子王树茂曾承担护送官银的任务。完成押运后，王家还获得了朝廷的赏赐。",
+        "en": "According to historical accounts of Tongxinggong, in 1900, Wang Zhengqing's son, Wang Shumao, escorted government silver during the westward journey of Empress Dowager Cixi and the Guangxu Emperor. The family later received an imperial award for the service."
+      }
+    },
+    {
+      "id": "escort-2-2",
+      "topic": "escort",
+      "group": 2,
+      "order": 2,
+      "q": {
+        "zh": "为什么朝廷会选择他们来护送？",
+        "en": "Why would the imperial court choose their escort agency?"
+      },
+      "a": {
+        "zh": "因为押运大量银两风险很高，必须选择有能力、有经验，而且值得信任的镖局。同兴公在当时已经积累了很高的声望，这也是它能够承担重要押运任务的原因。",
+        "en": "Because transporting large amounts of silver was extremely risky. The court needed an experienced and trustworthy agency. Tongxinggong had already established a strong reputation, making it a suitable choice for such an important assignment."
+      }
+    },
+    {
+      "id": "escort-3-0",
+      "topic": "escort",
+      "group": 3,
+      "order": 0,
+      "q": {
+        "zh": "古代镖师在路上遇到劫匪，是不是马上就要打架？",
+        "en": "When escorts encountered bandits, did they immediately start fighting?"
+      },
+      "a": {
+        "zh": "不一定。走镖讲究“先礼后兵”。如果遇到有人拦路，镖师通常会先尝试交涉，看看能不能通过江湖规矩解决问题。毕竟，他们最重要的任务是安全送达货物，而不是打赢每一场架。",
+        "en": "Not necessarily. Escorts often preferred negotiation before fighting. When bandits blocked the road, they might first try to resolve the situation through traditional codes of conduct. Their main responsibility was to deliver the cargo safely, not to win every fight."
+      }
+    },
+    {
+      "id": "escort-3-1",
+      "topic": "escort",
+      "group": 3,
+      "order": 1,
+      "q": {
+        "zh": "为什么不直接用武功把劫匪赶走？",
+        "en": "Why didn't they just use their martial arts skills to defeat the bandits?"
+      },
+      "a": {
+        "zh": "因为动手就意味着风险。即使镖师武艺高强，也可能有人受伤，货物也可能丢失。如果能通过交涉平安通过，对商人和镖局来说反而是更好的结果。",
+        "en": "Because fighting was risky. Even highly skilled escorts could be injured, and valuable cargo could be lost. If negotiation allowed everyone to pass safely, that was often the better outcome for both merchants and escorts."
+      }
+    },
+    {
+      "id": "escort-3-2",
+      "topic": "escort",
+      "group": 3,
+      "order": 2,
+      "q": {
+        "zh": "那镖师平时还要遵守什么规矩？",
+        "en": "What other rules did escorts have to follow?"
+      },
+      "a": {
+        "zh": "镖师有不少行规，比如武器不能随便离身，投宿时要注意客栈是否安全，还要随时观察周围有没有异常情况。这些规矩都是为了尽量降低长途押运的风险。",
+        "en": "Escorts followed many rules. For example, they kept their weapons close, carefully chose where to stay overnight, and watched for unusual activity. These practices helped reduce the risks of long-distance travel."
+      }
+    }
+  ]
+}

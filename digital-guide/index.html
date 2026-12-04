@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>阿榫 · Pingyao Digital Guide</title>
+  <link rel="stylesheet" href="./guide.css">
+  <script src="./guide.js" type="module"></script>
+</head>
+<body class="embedded">
+  <header class="guide-toolbar">
+    <div class="availability" id="availability" role="status"><i aria-hidden="true"></i><span id="health">Connecting to the guide…</span></div>
+    <div class="languages" aria-label="Narration language">
+      <button type="button" id="en" aria-pressed="true">EN</button>
+      <button type="button" id="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+    </div>
+  </header>
+  <main aria-label="Digital guide">
+    <section class="visit" aria-labelledby="stage-title">
+      <div class="stage" id="stage">
+        <div class="landmark"><img id="landmark" src="./03_rishengchang.jpg" width="832" height="480" alt=""></div>
+        <div class="portrait-layer">
+          <img src="./guide-portrait.jpg" width="432" height="768" alt="阿榫, the Pingyao digital guide">
+          <video id="standby" playsinline muted preload="none" hidden aria-hidden="true"></video>
+        </div>
+        <video id="player" playsinline hidden aria-label="Digital guide narration"></video>
+        <button id="play" class="play" type="button" hidden>Play narration</button>
+        <button id="stop-video" class="stop-video" type="button" hidden>Stop narration</button>
+        <button id="audio" class="audio" type="button" hidden>Mute</button>
+      </div>
+      <div class="stage-label">
+        <div><h2 id="stage-title">Rishengchang</h2><p id="stage-alt" lang="zh-Hans">日昇昌</p></div>
+        <button type="button" class="secondary" id="intro">Hear this stop</button>
+      </div>
+    </section>
+    <section class="dialog" aria-labelledby="dialog-title">
+      <h2 class="sr-only" id="dialog-title">Ask your guide</h2>
+      <div class="topics" id="topics"></div>
+      <div class="prompts" id="prompts"></div>
+      <div class="conversation" id="conversation" aria-live="polite" tabindex="0">
+        <p id="answer" class="guide-reply">Ask about this stop or choose a question above.</p>
+      </div>
+      <form class="ask" id="ask">
+        <label class="sr-only" id="ask-label" for="question">Enter a question</label>
+        <input type="text" id="question" maxlength="240" autocomplete="off" placeholder="Ask a question…" required>
+        <button id="voice" type="button" aria-pressed="false" hidden>Speak</button>
+        <button id="send" type="submit">Ask</button>
+      </form>
+      <div class="guide-feedback">
+        <p class="status" id="status" role="status"></p>
+        <button id="read-answer" class="secondary" type="button" hidden>Read aloud</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
